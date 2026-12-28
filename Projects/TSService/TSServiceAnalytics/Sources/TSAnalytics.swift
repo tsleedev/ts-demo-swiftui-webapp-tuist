@@ -9,7 +9,6 @@
 import FirebaseBridge
 import Foundation
 
-
 public struct TSAnalytics {
     public static func screenEvent(_ screenName: String, screenClass: Any) {
         FBAnalytics.screenEvent(screenName, screenClass: String(describing: type(of: screenClass)))
